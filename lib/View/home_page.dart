@@ -2,9 +2,9 @@ import 'package:flutter/material.dart';
 import 'package:practice2/Providers/task_provider.dart';
 import 'package:practice2/Widgets/custom_list_tile.dart';
 import 'package:provider/provider.dart';
-//I am cute!
+
 class HomePage extends StatelessWidget {
-  const new({super.key});
+  const HomePage({super.key});
 
   @override
   Widget build(BuildContext context) {
