@@ -5,7 +5,6 @@ import 'package:provider/provider.dart';
 
 class HomePage extends StatelessWidget {
   const HomePage({super.key});
-  //Mashy
   @override
   Widget build(BuildContext context) {
     TaskProvider taskProvider = Provider.of(context, listen: false);
